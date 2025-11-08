@@ -1,4 +1,4 @@
-module github.com/open-uem/nats
+module github.com/penguini10/nats
 
 go 1.24.2
 
