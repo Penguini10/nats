@@ -36,6 +36,7 @@ type LogicalDisk struct {
 	RemainingSpaceInUnits string `json:"remaining_space_in_units,omitempty"`
 	VolumeName            string `json:"volume_name,omitempty"`
 	BitLockerStatus       string `json:"bitlocker_status,omitempty"`
+	BitLockerKey          string `json:"bitlocker_key,omitempty"`	
 }
 
 type PhysicalDisk struct {
